@@ -16,18 +16,18 @@
     "@workspace/contracts": "workspace:*",
     "@workspace/core": "workspace:*",
     "@workspace/protocol": "workspace:*",
-    "minimatch": "^11.0.9",
-    "playwright-core": "^1.65.1",
+    "minimatch": "^11.0.10",
+    "playwright-core": "^1.65.2",
     "yaml": "^2.9.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/node": "^26.6.6",
-    "eslint": "^10.15.0",
-    "globals": "^17.14.0",
+    "@types/node": "^26.6.11",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
     "typescript": "~6.0.3",
-    "typescript-eslint": "^8.73.0",
-    "vitest": "^5.1.1"
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2"
   }
 }
